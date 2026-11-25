@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARNT Academy — академия английского языка</title>
+  <meta name="description" content="ARNT Academy — академия английского языка Арины Ткачевой: английский через психологию, науку, искусство и культуру.">
+  <meta name="theme-color" content="#1A2E22">
+  <link rel="canonical" href="https://arntacademy.ru/">
+  <link rel="icon" href="assets/img/logo-dark.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-dark.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="ARNT Academy">
+  <meta property="og:url" content="https://arntacademy.ru/">
+  <meta property="og:title" content="ARNT Academy — академия английского языка Арины Ткачевой">
+  <meta property="og:description" content="Английский через психологию, науку, искусство и культуру. Новая тема каждую неделю, уровень от B1.">
+  <meta property="og:image" content="https://arntacademy.ru/assets/img/og-image.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"ARNT Academy","url":"https://arntacademy.ru/","logo":"https://arntacademy.ru/assets/img/logo-dark.png","email":"arntacademy@gmail.com","founder":{"@type":"Person","name":"Арина Ткачева"},"description":"Онлайн-курс английского языка через психологию, науку, искусство и культуру. Уровень от B1."}</script>
+  <!-- Безопасность: загрузка только с собственного домена -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://mc.yandex.ru; font-src 'self'; connect-src 'self' https://mc.yandex.ru; frame-src blob: https://mc.yandex.ru https://mc.yandex.com; child-src blob: https://mc.yandex.ru https://mc.yandex.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- Фирменные шрифты хранятся локально (без передачи данных посетителей третьим лицам) -->
+  <link rel="stylesheet" href="css/fonts-cyr.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a href="#/" class="nav__brand"><img src="assets/img/logo-cream.png" alt="">ARNT</a>
+    <nav class="nav__links" id="navLinks"></nav>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span></button>
+  </header>
+  <div class="mobile-menu" id="mobileMenu"></div>
+
+  <main id="app"></main>
+  <footer class="footer" id="footer"></footer>
+  <div class="toast" id="toast"></div>
+  <div class="cookie-bar" id="cookieBar" hidden>
+    <p>Мы используем cookie: необходимые — для работы сайта, аналитические (Яндекс Метрика) — только с вашего согласия, чтобы делать сайт удобнее. Подробнее — в <a href="#/cookies">уведомлении об использовании cookie</a>.</p>
+    <div class="cookie-bar__btns"><button class="btn" data-cookie="necessary">Только необходимые</button><button class="btn btn--solid" data-cookie="all">Принять</button></div>
+  </div>
+  <div class="modal" id="consentModal" hidden>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="consentTitle">
+      <button class="modal__close" data-consent-close aria-label="Закрыть">×</button>
+      <p class="eyebrow">Перед переходом</p>
+      <h2 class="h3" id="consentTitle">Подтвердите согласие на обработку данных</h2>
+      <p class="muted small">Вы переходите во внешний сервис, где сможете оставить свои данные для записи.</p>
+      <div class="consent-slot"></div>
+      <a class="btn btn--solid is-disabled" id="consentGo" href="#" target="_blank" rel="noopener">Продолжить →</a>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
