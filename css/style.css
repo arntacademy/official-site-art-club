@@ -211,10 +211,20 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .luxury p { color: var(--cream-70); font-size: 15px; margin: 0 0 14px; }
 .luxury p.quote { color: var(--cream); font-size: clamp(20px, 2vw, 26px); margin-bottom: 22px; }
 .luxury .sign { margin: 22px 0 34px !important; }
-.photo-section--formats .photo-section__bg::after { background: rgba(37,24,2,.8); }
-.photo-section--formats .plans { background: rgba(242,235,214,.2); }
-.photo-section--formats .plan { background: rgba(37,24,2,.55); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
-.photo-section--formats .plan.featured { background: rgba(37,24,2,.85); }
+.photo-section--formats .photo-section__bg::after { background: rgba(37,24,2,.38); }
+.photo-section--formats .section-head { justify-content: center; text-align: center; }
+.photo-section--formats .section-head .eyebrow { color: var(--white); opacity: .85; }
+.photo-section--formats .section-head .eyebrow.line::before { display: none; }
+.photo-section--formats .section-head > div { padding: 34px clamp(30px, 5vw, 70px); background: rgba(26,46,34,.32); border: 1px solid rgba(253,253,253,.14); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+.photo-section--formats .section-head .eyebrow { margin-bottom: 14px; }
+.plans-consent { max-width: 620px; margin-top: 26px; }
+.photo-section--formats .plans-consent { margin: 24px auto 0; padding: 16px 20px; background: rgba(26,46,34,.32); border: 1px solid rgba(253,253,253,.14); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+.photo-section--formats .consent-check { color: var(--white); }
+.photo-section--formats .plans { background: none; border: 0; gap: 20px; max-width: 1040px; margin: 0 auto; }
+.photo-section--formats .plan { background: rgba(26,46,34,.32); border: 1px solid rgba(253,253,253,.14); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+.photo-section--formats .plan li { color: var(--white); opacity: .85; border-top-color: rgba(253,253,253,.14); }
+.photo-section--formats .plan .muted { color: var(--white); opacity: .7; }
+.photo-section--formats .plan.featured { background: rgba(37,24,2,.45); }
 
 .photo-section--concept .photo-section__bg { background-position: center 40%; }
 .photo-section--concept .photo-section__bg::after { background: linear-gradient(180deg, rgba(37,24,2,.9), rgba(37,24,2,.82) 50%, rgba(37,24,2,.92)); }

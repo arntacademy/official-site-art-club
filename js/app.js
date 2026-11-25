@@ -308,7 +308,7 @@
         <p class="quote" style="font-size:20px">${p.note}</p>
         <a class="btn ${p.featured ? 'btn--solid' : ''}" ${p.url ? `href="${p.url}" target="_blank" rel="noopener" data-needs-consent` : `href="#/formats"`}>Выбрать формат ${ARR}</a></div>`).join('')}
     </div>
-    <div style="max-width:620px;margin-top:26px">${consentCheck('Кнопка «Выбрать формат» откроет Telegram-бот ARNT Academy.')}</div>`;
+    <div class="plans-consent">${consentCheck('Кнопка «Выбрать формат» откроет Telegram-бот ARNT Academy.')}</div>`;
 
   const FORMAT = [
     ['Одна тема в месяц', 'Глобальная тема месяца, разделённая на четыре недели. Глубина вместо разрозненных топиков.'],
