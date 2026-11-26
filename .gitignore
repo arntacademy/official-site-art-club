@@ -1,2 +1,20 @@
+# Системные файлы
 .DS_Store
+Thumbs.db
 *.log
+
+# Секреты и локальные настройки — никогда не коммитить
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa*
+credentials*.json
+
+# Редакторы и инструменты
+.vscode/
+.idea/
+.claude/settings.local.json
+node_modules/

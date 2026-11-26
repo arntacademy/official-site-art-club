@@ -25,7 +25,7 @@
 
 # Служебные файлы не отдаём посетителям
 RedirectMatch 404 /\.git
-<FilesMatch "^(README\.md|_headers|\.gitignore)$">
+<FilesMatch "^(.*\.md|_headers|\.gitignore|\.env.*)$">
   Require all denied
 </FilesMatch>
 
