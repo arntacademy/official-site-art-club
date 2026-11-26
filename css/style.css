@@ -121,8 +121,9 @@ button, input, textarea, select { font: inherit; color: inherit; }
   padding: 120px clamp(24px, 5vw, 80px) 70px;
   background-size: cover; background-position: center;
 }
+.hero__glass-bg { position: absolute; inset: 0; z-index: 0; background-size: cover; background-position: center; pointer-events: none; }
 .hero__glass::before { /* лёгкое затемнение для читаемости текста */
-  content: ''; position: absolute; inset: 0; pointer-events: none;
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background: linear-gradient(90deg, rgba(37,24,2,.42), rgba(37,24,2,.12) 85%);
 }
 .hero__content { position: relative; z-index: 2; max-width: 460px; opacity: 0; transform: translateY(18px); animation: rise 1.2s .3s var(--ease) forwards; }
@@ -284,6 +285,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 .marquee__track { display: flex; gap: 72px; width: max-content; animation: marquee 38s linear infinite; }
 .marquee__track span { font-family: var(--serif); font-size: 17px; color: var(--white); white-space: nowrap; }
 .marquee:hover .marquee__track { animation-play-state: paused; }
+.marquee--link { display: block; color: inherit; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ---------- Карточки недель (асимметрия как в примере) ---------- */
@@ -572,8 +574,10 @@ body:not(.consent-ok) .btn[data-needs-consent] { opacity: .55; }
 @media (max-width: 760px) {
   body { font-size: 14px; }
   .hero { grid-template-columns: 1fr; height: auto; max-height: none; min-height: 100svh; }
-  .hero__right { display: none; }
-  .hero__glass { min-height: 100svh; justify-content: flex-end; padding-bottom: 70px; }
+  /* под стеклом — чёткое фото библиотеки, стекло полупрозрачное */
+  .hero__right { position: absolute; inset: 0; z-index: 0; }
+  .hero__glass-bg { opacity: .35; }
+  .hero__glass { min-height: 100svh; justify-content: flex-end; padding-bottom: 70px; backdrop-filter: blur(2px); -webkit-backdrop-filter: blur(2px); }
   .hero__glass::before { background: linear-gradient(180deg, rgba(37,24,2,.15) 30%, rgba(37,24,2,.7)); }
   .split, .founder, .auth { grid-template-columns: 1fr; }
   .auth__img { min-height: 34vh; }
